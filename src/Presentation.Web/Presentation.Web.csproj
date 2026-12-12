@@ -19,7 +19,7 @@
     <PackageReference Include="Blazorise.Charts.Streaming" Version="0.9.1.2" />
     <PackageReference Include="Blazorise.TreeView" Version="0.9.1.2" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.AzureAD.UI" Version="3.1.6" />
-    <PackageReference Include="Microsoft.Identity.Web" Version="0.2.0-preview" />
+    <PackageReference Include="Microsoft.Identity.Web" Version="3.16.0" />
     <PackageReference Include="Microsoft.Identity.Web.UI" Version="0.2.0-preview" />
     <PackageReference Include="Serilog.AspNetCore" Version="3.2.0" />
     <PackageReference Include="Serilog.Enrichers.Environment" Version="2.1.3" />
